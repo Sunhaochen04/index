@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="孙浩宸 - 前端开发工程师简历" />
+  <title>孙浩宸 · 个人简历</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1a1d26;
+      --muted: #5c6370;
+      --accent: #2563eb;
+      --border: #e8eaef;
+      --shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    header {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 2rem 1.75rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .tagline {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 1.25rem;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.65rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .meta span strong {
+      color: var(--text);
+      font-weight: 600;
+      margin-right: 0.35rem;
+    }
+    section {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.15rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+    h3 {
+      margin: 1.25rem 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    h3:first-of-type {
+      margin-top: 0;
+    }
+    .project-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem 1rem;
+    }
+    .project-title h3 {
+      margin: 0;
+    }
+    .period {
+      color: var(--muted);
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    ul {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.35rem;
+    }
+    .stack {
+      margin: 0.5rem 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .stack strong {
+      color: var(--text);
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.75rem 1.5rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 1rem 0;
+    }
+    @media print {
+      body {
+        background: #fff;
+      }
+      .wrap {
+        max-width: none;
+        padding: 0;
+      }
+      header,
+      section {
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        page-break-inside: avoid;
+      }
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>孙浩宸</h1>
+      <p class="tagline">意向岗位：前端开发</p>
+      <div class="meta">
+        <span><strong>性别</strong>男</span>
+        <span><strong>年龄</strong>21</span>
+        <span><strong>电话</strong><a href="tel:15984577619">15984577619</a></span>
+        <span><strong>邮箱</strong><a href="mailto:1362744675@qq.com">1362744675@qq.com</a></span>
+        <span><strong>最高学历</strong>本科</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>教育经历</h2>
+      <div class="project-title" style="margin-top:0.5rem">
+        <h3 style="margin:0">大连东软信息学院</h3>
+        <span class="period">2023.9 — 2027.6</span>
+      </div>
+      <p class="muted" style="margin:0.35rem 0 0">计算机科学与技术 · 本科</p>
+      <p class="muted" style="margin:0.5rem 0 0"><strong>学术成就：</strong>专业 GPA 2.76/4；通过大学英语四级；获 2024 中促杯英语翻译奖。</p>
+    </section>
+
+    <section>
+      <h2>项目经历</h2>
+
+      <div>
+        <div class="project-title">
+          <h3>3D 智诊（微信小程序）</h3>
+          <span class="period">2025.09 — 2026.03</span>
+        </div>
+        <p class="muted"><strong>项目简介：</strong>面向基层健康管理与用户自助筛查的微信小程序，以人体 3D 模型交互为核心，通过可视化症状定位与结构化健康建议，帮助用户实现「症状识别—知识获取—持续管理」的闭环。</p>
+        <p class="stack"><strong>技术栈：</strong>微信小程序框架、Three.js（3D 模型交互）</p>
+        <p style="margin:0.5rem 0 0"><strong>项目职责（前端开发）</strong></p>
+        <ul>
+          <li>参与需求分析、产品设计及功能规划，聚焦 3D 模型交互、症状标签、健康档案等模块方案梳理。</li>
+          <li>负责前端开发：页面架构、数据接口封装、内容管理及云端能力落地，协同部署云函数。</li>
+          <li>使用 Three.js 加载 OBJ 与 MTL，完成 H5 场景中的模型渲染、展示与交互适配。</li>
+          <li>集成论坛交流、健康档案、历史记录与个性化推荐，保障多端运行稳定性。</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="project-title">
+          <h3>汽车之家移动端网页复刻</h3>
+          <span class="period">2025.09 — 2025.12</span>
+        </div>
+        <p class="muted"><strong>项目简介：</strong>基于原型图独立完成移动端复刻，还原核心功能与交互，覆盖响应式展示、动态数据与智能咨询，并完成服务器配置与公网部署。</p>
+        <p class="stack"><strong>技术栈：</strong>HTML5、Vue、火山方舟大模型 API</p>
+        <p style="margin:0.5rem 0 0"><strong>项目职责（前端开发）</strong></p>
+        <ul>
+          <li>搭建页面结构并实现响应式布局；HTML5 语义化 + CSS3 媒体查询适配主流移动分辨率。</li>
+          <li>基于 Vue 构建交互体系，自建 JSON 模拟接口，通过状态管理实现动态渲染。</li>
+          <li>集成火山方舟大模型 API，开发智能咨询模块，支持实时交互。</li>
+          <li>配置 Nginx 与端口映射，保障公网稳定访问。</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="project-title">
+          <h3>鸿蒙智能驾仓 · 车主 App</h3>
+          <span class="period">2025.12 — 2026.01</span>
+        </div>
+        <p class="muted"><strong>项目简介：</strong>适配鸿蒙智能驾仓生态，满足车主远程管理与交互需求；基于 HarmonyOS 独立开发车主 App，覆盖全场景使用，保障功能稳定与生态适配。</p>
+        <p class="stack"><strong>技术栈：</strong>HarmonyOS、ArkTS、ArkUI</p>
+        <p style="margin:0.5rem 0 0"><strong>项目职责（前端开发）</strong></p>
+        <ul>
+          <li>独立负责 App 前端全流程：登录注册、首页、车控、反馈、我的等模块。</li>
+          <li>实现车辆信息展示、远程控车、空调调节、车架号绑定、反馈提交与管理等。</li>
+          <li>适配鸿蒙规范，优化交互与稳定性，确保在智能驾仓环境下流畅运行。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>相关技能</h2>
+      <div class="skills-grid" style="margin-top:0.75rem">
+        <div>熟悉 <strong>HTML</strong>、<strong>CSS</strong></div>
+        <div>熟悉 <strong>JavaScript</strong>、<strong>Vue</strong></div>
+        <div>熟悉 <strong>Node.js</strong></div>
+        <div>了解 <strong>Java</strong>、<strong>Python</strong>、<strong>C</strong>、<strong>C++</strong></div>
+        <div>大学英语四级，读写能力良好</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>自我评价</h2>
+      <ul style="margin-top:0.5rem">
+        <li>对前端开发充满热情，熟练使用 Cursor、Trae 等 AI 编程工具，具备团队协作与问题解决能力，注重代码质量与用户体验。</li>
+        <li><strong>专业能力：</strong>能运用 AI 工具辅助开发，具备扎实的前端落地能力。</li>
+        <li><strong>职业态度：</strong>善于协作与拆解任务，保障功能交付的流畅与稳定。</li>
+        <li><strong>职业潜力：</strong>主动学习新技术栈，通过实践持续提升开发能力。</li>
+      </ul>
+    </section>
+
+    <footer>本页为静态简历，可打印或 PDF 导出使用。</footer>
+  </div>
+</body>
+</html>
